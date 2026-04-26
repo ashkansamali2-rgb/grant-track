@@ -1,0 +1,233 @@
+[2026-04-05 20:10:00.057] INFO : FundFlow v2.0.0 started {"url":"http://localhost:3002","environment":"development","encryption":"none (set ENCRYPT_DB=true)"}
+[2026-04-05 20:10:35.061] INFO : Database loaded from plain JSON
+[2026-04-05 20:10:35.064] INFO : GET /api/health 200 4ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 20:10:46.162] WARN : Failed login attempt {"email":"aoife@cybersafekids.ie","ip":"::1"}
+[2026-04-05 20:10:46.162] WARN : POST /api/auth/login 401 0ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 20:10:50.726] WARN : Failed login attempt {"email":"aoife@cybersafekids.ie","ip":"::1"}
+[2026-04-05 20:10:50.727] WARN : POST /api/auth/login 401 1ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 20:12:02.083] WARN : Failed login attempt {"email":"aoife@cybersafekids.ie","ip":"::1"}
+[2026-04-05 20:12:02.084] WARN : POST /api/auth/login 401 1ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 20:12:22.366] WARN : Failed login attempt {"email":"finance@cybersafekids.ie","ip":"::1"}
+[2026-04-05 20:12:22.367] WARN : POST /api/auth/login 401 1ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 20:12:40.629] INFO : FundFlow v2.0.0 started {"url":"http://localhost:3002","environment":"development","encryption":"none (set ENCRYPT_DB=true)"}
+[2026-04-05 20:12:51.252] INFO : SIGTERM received — shutting down gracefully
+[2026-04-05 20:12:52.364] INFO : FundFlow v2.0.0 started {"url":"http://localhost:3002","environment":"development","encryption":"none (set ENCRYPT_DB=true)"}
+[2026-04-05 20:12:55.277] INFO : Database loaded from plain JSON
+[2026-04-05 20:12:55.279] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:12:55.280] INFO : POST /api/auth/login 200 3ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 20:13:18.964] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:13:18.965] INFO : POST /api/auth/login 200 1ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 20:13:18.979] INFO : GET /api/analytics/summary 200 1ms {"ip":"::1","userAgent":"curl/8.7.1","userId":"s1"}
+[2026-04-05 20:13:18.987] INFO : GET /api/calendar/events 200 0ms {"ip":"::1","userAgent":"curl/8.7.1","userId":"s1"}
+[2026-04-05 20:13:33.930] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:13:33.930] INFO : POST /api/auth/login 200 0ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 20:13:33.949] INFO : iCal exported {"userId":"s1","eventCount":2}
+[2026-04-05 20:13:33.949] INFO : GET /api/calendar/ical 200 1ms {"ip":"::1","userAgent":"curl/8.7.1","userId":"s1"}
+[2026-04-05 20:13:33.957] INFO : Calendar token generated {"userId":"s1"}
+[2026-04-05 20:13:33.957] INFO : POST /api/calendar/token 200 0ms {"ip":"::1","userAgent":"curl/8.7.1","userId":"s1"}
+[2026-04-05 20:20:56.549] INFO : SIGTERM received — shutting down gracefully
+[2026-04-05 20:20:57.675] INFO : FundFlow v2.0.0 started {"url":"http://localhost:3002","environment":"development","encryption":"none (set ENCRYPT_DB=true)"}
+[2026-04-05 20:20:59.676] INFO : Database loaded from plain JSON
+[2026-04-05 20:21:00.573] INFO : GET /api/health 200 3ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 20:21:00.586] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:21:00.587] INFO : POST /api/auth/login 200 3ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 20:21:00.602] INFO : GET /api/analytics/summary 200 1ms {"ip":"::1","userAgent":"curl/8.7.1","userId":"s1"}
+[2026-04-05 20:21:00.609] INFO : GET /api/notifications 200 0ms {"ip":"::1","userAgent":"curl/8.7.1","userId":"s1"}
+[2026-04-05 20:21:00.617] INFO : POST /api/notifications/check 200 1ms {"ip":"::1","userAgent":"curl/8.7.1","userId":"s1"}
+[2026-04-05 20:21:00.634] INFO : iCal exported {"userId":"s1","eventCount":2}
+[2026-04-05 20:21:00.634] INFO : GET /api/calendar/ical 200 0ms {"ip":"::1","userAgent":"curl/8.7.1","userId":"s1"}
+[2026-04-05 20:21:00.640] INFO : GET /api/export/financial-summary 200 0ms {"ip":"::1","userAgent":"curl/8.7.1","userId":"s1"}
+[2026-04-05 20:22:04.977] INFO : GET / 200 2ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 20:22:04.986] INFO : GET /js/api-client.js 200 0ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 20:22:04.994] INFO : GET /js/notifications-client.js 200 0ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 20:22:05.034] INFO : New user registered {"userId":"usr_1775416925008","email":"test@example.com"}
+[2026-04-05 20:22:05.034] INFO : POST /api/auth/signup 201 27ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 20:22:05.044] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:22:05.045] INFO : POST /api/auth/login 200 1ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 20:22:05.064] INFO : GET /api/data 200 1ms {"ip":"::1","userAgent":"curl/8.7.1","userId":"s1"}
+[2026-04-05 20:22:05.091] INFO : GET /api/export/report/proj-001 200 9ms {"ip":"::1","userAgent":"curl/8.7.1","userId":"s1"}
+[2026-04-05 20:24:47.480] INFO : GET / 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:24:47.549] INFO : GET /css/style.css 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:24:47.552] INFO : GET /js/error-boundaries.js?v=20260405a 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:24:47.552] INFO : GET /js/api-client.js?v=20260405a 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:24:47.553] INFO : GET /js/features.js?v=20260405c 200 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:24:47.553] INFO : GET /js/notifications-client.js?v=20260405a 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:24:47.554] INFO : GET /js/app.js?v=20260405b 200 3ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:24:47.569] WARN : GET /data/db.json 404 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:24:47.607] INFO : GET /db.json 200 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:24:47.611] WARN : POST /api/save 401 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:24:48.600] INFO : GET / 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:24:48.671] WARN : GET /data/db.json 404 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:24:48.692] WARN : POST /api/save 401 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:24:54.844] INFO : GET / 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:24:54.876] WARN : GET /data/db.json 404 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:24:54.880] WARN : POST /api/save 401 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:25:06.521] INFO : GET / 200 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:25:06.588] WARN : GET /data/db.json 404 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:25:06.609] WARN : POST /api/save 401 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:25:06.925] INFO : GET / 200 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:25:06.989] WARN : GET /data/db.json 404 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:25:07.012] WARN : POST /api/save 401 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:26:50.322] INFO : FundFlow v2.0.0 started {"url":"http://localhost:3002","environment":"development","encryption":"none (set ENCRYPT_DB=true)"}
+[2026-04-05 20:26:52.327] INFO : Database loaded from plain JSON
+[2026-04-05 20:26:59.427] INFO : GET / 200 4ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:26:59.517] INFO : GET / 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:26:59.622] WARN : GET /data/db.json 404 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:26:59.652] WARN : POST /api/save 401 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:28:57.261] WARN : POST /api/save 401 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:28:57.266] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:28:57.267] INFO : POST /api/auth/login 200 5ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:28:59.192] WARN : POST /api/save 401 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:28:59.193] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:28:59.194] INFO : POST /api/auth/login 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:28:59.686] WARN : POST /api/save 401 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:28:59.688] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:28:59.688] INFO : POST /api/auth/login 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:29:00.179] WARN : POST /api/save 401 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:29:00.180] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:29:00.180] INFO : POST /api/auth/login 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:29:17.921] INFO : GET /api/health 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:29:23.190] WARN : POST /api/save 401 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:29:23.191] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:29:23.192] INFO : POST /api/auth/login 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:29:23.539] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:29:23.539] INFO : POST /api/auth/login 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:29:23.540] WARN : POST /api/save 401 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:29:23.830] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:29:23.830] INFO : POST /api/auth/login 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:29:23.831] WARN : POST /api/save 401 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:29:24.186] WARN : POST /api/save 401 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:29:24.188] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:29:24.188] INFO : POST /api/auth/login 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:31:59.226] INFO : SIGINT received — shutting down gracefully
+[2026-04-05 20:42:19.586] INFO : FundFlow v2.0.0 started {"url":"http://localhost:3002","environment":"development","encryption":"none (set ENCRYPT_DB=true)"}
+[2026-04-05 20:42:21.587] INFO : Database loaded from plain JSON
+[2026-04-05 20:43:05.586] INFO : GET /api/health 200 4ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 20:43:21.867] WARN : Failed login attempt {"email":"aoife.brennan@pobalpartners.ie","ip":"::1"}
+[2026-04-05 20:43:21.867] WARN : POST /api/auth/login 401 0ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 20:43:33.260] WARN : Failed login attempt {"email":"aoife.brennan@pobalpartners.ie","ip":"::1"}
+[2026-04-05 20:43:33.260] WARN : POST /api/auth/login 401 1ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 20:43:52.645] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:43:52.645] INFO : POST /api/auth/login 200 3ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 20:44:42.385] INFO : GET / 200 1ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 20:45:15.240] INFO : GET /api/health 200 0ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 20:47:26.330] INFO : SIGTERM received — shutting down gracefully
+[2026-04-05 20:47:26.431] INFO : FundFlow v2.0.0 started {"url":"http://localhost:3002","environment":"development","encryption":"none (set ENCRYPT_DB=true)"}
+[2026-04-05 20:47:28.433] INFO : Database loaded from plain JSON
+[2026-04-05 20:47:36.675] INFO : GET / 200 3ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:47:36.707] INFO : GET /css/style.css 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:47:36.711] INFO : GET /js/error-boundaries.js?v=20260405a 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:47:36.712] INFO : GET /js/api-client.js?v=20260405a 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:47:36.712] INFO : GET /js/features.js?v=20260405c 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:47:36.712] INFO : GET /js/notifications-client.js?v=20260405a 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:47:36.713] INFO : GET /js/app.js?v=20260405b 200 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:47:36.817] WARN : GET /data/db.json 404 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:47:54.837] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:47:54.838] INFO : POST /api/auth/login 200 5ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:47:55.531] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:47:55.532] INFO : POST /api/auth/login 200 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:47:56.013] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:47:56.013] INFO : POST /api/auth/login 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:47:56.236] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:47:56.237] INFO : POST /api/auth/login 200 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:47:56.472] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:47:56.473] INFO : POST /api/auth/login 200 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:47:56.689] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:47:56.690] INFO : POST /api/auth/login 200 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:47:56.860] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:47:56.860] INFO : POST /api/auth/login 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:47:57.055] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:47:57.056] INFO : POST /api/auth/login 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:47:57.252] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:47:57.253] INFO : POST /api/auth/login 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:47:57.480] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 20:47:57.481] INFO : POST /api/auth/login 200 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:47:57.672] WARN : Rate limit exceeded {"ip":"::1","url":"/auth/login","method":"POST","limit":10,"windowMs":900000}
+[2026-04-05 20:47:57.673] WARN : POST /api/auth/login 429 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:49:14.609] INFO : GET / 200 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:49:14.648] WARN : GET /data/db.json 404 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:49:57.810] INFO : SIGINT received — shutting down gracefully
+[2026-04-05 20:52:55.679] INFO : FundFlow v2.0.0 started {"url":"http://localhost:3002","environment":"development","encryption":"none (set ENCRYPT_DB=true)"}
+[2026-04-05 20:52:57.682] INFO : Database loaded from plain JSON
+[2026-04-05 20:53:01.066] INFO : GET / 200 5ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:53:01.495] INFO : GET /data/db.json 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:53:01.523] INFO : GET /db.json 200 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:53:43.465] INFO : SIGINT received — shutting down gracefully
+[2026-04-05 20:58:19.064] INFO : FundFlow v2.0.0 started {"url":"http://localhost:3002","environment":"development","encryption":"none (set ENCRYPT_DB=true)"}
+[2026-04-05 20:58:21.067] INFO : Database loaded from plain JSON
+[2026-04-05 20:58:25.233] INFO : GET / 200 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:58:25.270] INFO : GET /css/style.css 200 3ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:58:25.273] INFO : GET /js/error-boundaries.js?v=20260405a 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:58:25.273] INFO : GET /js/api-client.js?v=20260405a 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:58:25.273] INFO : GET /js/notifications-client.js?v=20260405a 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:58:25.273] INFO : GET /js/features.js?v=20260405c 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:58:25.276] INFO : GET /js/app.js?v=20260405b 200 4ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:58:25.413] INFO : GET /data/db.json 200 3ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 20:59:27.958] INFO : SIGINT received — shutting down gracefully
+[2026-04-05 21:07:00.945] INFO : FundFlow v2.0.0 started {"url":"http://localhost:3002","environment":"development","encryption":"none (set ENCRYPT_DB=true)"}
+[2026-04-05 21:07:02.948] INFO : Database loaded from plain JSON
+[2026-04-05 21:07:27.352] INFO : GET /api/health 200 2ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 21:07:27.361] INFO : GET / 200 1ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 21:09:53.441] INFO : GET /api/health 200 1ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 21:10:04.892] INFO : GET /data/db.json 200 1ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 21:11:06.235] INFO : GET /api/health 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:11:06.750] INFO : GET / 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:11:06.818] INFO : GET /data/db.json 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:19:31.256] INFO : GET / 200 4ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:19:31.617] INFO : GET /data/db.json 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:30.162] INFO : GET / 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:30.226] INFO : GET /data/db.json 304 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:30.979] INFO : GET / 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:31.029] INFO : GET /data/db.json 304 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:31.538] INFO : GET / 200 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:31.580] INFO : GET /data/db.json 304 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:31.817] INFO : GET / 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:31.865] INFO : GET /data/db.json 304 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:32.060] INFO : GET / 200 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:32.103] INFO : GET /data/db.json 304 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:32.332] INFO : GET / 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:32.385] INFO : GET /data/db.json 304 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:32.773] INFO : GET / 200 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:32.818] INFO : GET /data/db.json 304 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:33.214] INFO : GET / 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:33.261] INFO : GET /data/db.json 304 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:33.664] INFO : GET / 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:33.711] INFO : GET /data/db.json 304 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:34.100] INFO : GET / 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:34.150] INFO : GET /data/db.json 304 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:34.536] INFO : GET / 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:34.584] INFO : GET /data/db.json 304 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:35.398] INFO : GET / 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:22:35.455] INFO : GET /data/db.json 304 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:24:47.789] INFO : FundFlow v2.0.0 started {"url":"http://localhost:3002","environment":"development","encryption":"none (set ENCRYPT_DB=true)"}
+[2026-04-05 21:24:49.792] INFO : Database loaded from plain JSON
+[2026-04-05 21:26:48.512] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 21:26:48.514] INFO : POST /api/auth/login 200 5ms {"ip":"::1","userAgent":"curl/8.7.1","userId":null}
+[2026-04-05 21:28:48.483] INFO : GET / 200 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36","userId":null}
+[2026-04-05 21:28:48.498] INFO : GET /css/style.css 200 7ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36","userId":null}
+[2026-04-05 21:28:48.498] INFO : GET /js/error-boundaries.js?v=20260405a 200 6ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36","userId":null}
+[2026-04-05 21:28:48.499] INFO : GET /js/api-client.js?v=20260405a 200 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36","userId":null}
+[2026-04-05 21:28:48.500] INFO : GET /js/features.js?v=20260405c 200 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36","userId":null}
+[2026-04-05 21:28:48.501] INFO : GET /js/notifications-client.js?v=20260405a 200 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36","userId":null}
+[2026-04-05 21:28:48.501] INFO : GET /js/app.js?v=20260405b 200 3ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36","userId":null}
+[2026-04-05 21:28:48.573] INFO : GET /data/db.json 200 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36","userId":null}
+[2026-04-05 21:28:48.606] WARN : GET /favicon.ico 404 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36","userId":null}
+[2026-04-05 21:28:49.551] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 21:28:49.552] INFO : POST /api/auth/login 200 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36","userId":null}
+[2026-04-05 21:29:03.619] INFO : GET / 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36","userId":null}
+[2026-04-05 21:29:03.630] INFO : GET /css/style.css 200 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36","userId":null}
+[2026-04-05 21:29:03.630] INFO : GET /js/error-boundaries.js?v=20260405a 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36","userId":null}
+[2026-04-05 21:29:03.630] INFO : GET /js/api-client.js?v=20260405a 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36","userId":null}
+[2026-04-05 21:29:03.631] INFO : GET /js/notifications-client.js?v=20260405a 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36","userId":null}
+[2026-04-05 21:29:03.632] INFO : GET /js/features.js?v=20260405c 200 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36","userId":null}
+[2026-04-05 21:29:03.633] INFO : GET /js/app.js?v=20260405b 200 4ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36","userId":null}
+[2026-04-05 21:29:03.686] INFO : GET /data/db.json 200 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36","userId":null}
+[2026-04-05 21:29:03.714] WARN : GET /favicon.ico 404 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36","userId":null}
+[2026-04-05 21:29:04.416] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 21:29:04.417] INFO : POST /api/auth/login 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36","userId":null}
+[2026-04-05 21:29:43.420] INFO : GET / 200 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:29:43.490] INFO : GET /data/db.json 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:29:44.400] INFO : GET / 200 1ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:29:44.466] INFO : GET /data/db.json 304 0ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}
+[2026-04-05 21:29:59.092] INFO : User logged in {"userId":"s1","email":"finance@cybersafekids.ie"}
+[2026-04-05 21:29:59.093] INFO : POST /api/auth/login 200 2ms {"ip":"::1","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3.1 Safari/605.1.15","userId":null}

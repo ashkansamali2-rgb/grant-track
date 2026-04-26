@@ -1,0 +1,28 @@
+{
+  "name": "fundflow",
+  "version": "2.0.0",
+  "description": "Professional charity finance tracking and grant management system",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node server.js"
+  },
+  "keywords": [
+    "charity",
+    "finance",
+    "grants",
+    "nonprofit",
+    "accounting"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "puppeteer": "^24.40.0"
+  }
+}

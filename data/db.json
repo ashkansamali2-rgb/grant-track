@@ -1,0 +1,671 @@
+{
+  "org": {
+    "name": "CyberSafe Kids Ireland",
+    "finance_lead_email": "finance@cybersafekids.ie",
+    "unrestricted_fund": 25000,
+    "unrestricted_spent": 8750,
+    "total_income_ytd": 95500,
+    "total_spent_ytd": 51200,
+    "setup_complete": true,
+    "password": "grant2024",
+    "user_passwords": {},
+    "calendar_integrations": {
+      "google": {
+        "connected": true,
+        "email": "finance@cybersafekids.ie"
+      }
+    },
+    "channels": [
+      {
+        "id": "ch_general",
+        "name": "general",
+        "type": "group",
+        "members": [
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6"
+        ],
+        "messages": [
+          {
+            "id": "m1",
+            "senderId": "s1",
+            "text": "Welcome to FundFlow Team Chat!",
+            "timestamp": "2026-04-02T10:00:00Z"
+          },
+          {
+            "id": "m2",
+            "senderId": "s2",
+            "text": "Great to have this collaboration space",
+            "timestamp": "2026-04-02T10:15:00Z"
+          },
+          {
+            "id": "msg_1775337667976",
+            "senderId": "s1",
+            "text": "hi guys",
+            "timestamp": "2026-04-04T21:21:07.976Z",
+            "reactions": []
+          }
+        ]
+      },
+      {
+        "id": "ch_finance",
+        "name": "finance",
+        "type": "group",
+        "members": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "messages": [
+          {
+            "id": "m3",
+            "senderId": "s3",
+            "text": "Monthly reconciliation is complete",
+            "timestamp": "2026-04-01T16:30:00Z"
+          }
+        ]
+      },
+      {
+        "id": "dm_s1_s2",
+        "type": "dm",
+        "members": [
+          "s1",
+          "s2"
+        ],
+        "messages": []
+      }
+    ],
+    "appearance": {
+      "dashboard_widgets": [
+        {
+          "id": "metrics",
+          "label": "Metrics Strip",
+          "visible": true,
+          "order": 0
+        },
+        {
+          "id": "deadlines",
+          "label": "Deadline Banners",
+          "visible": true,
+          "order": 1
+        },
+        {
+          "id": "projects",
+          "label": "Project Cards",
+          "visible": true,
+          "order": 2
+        },
+        {
+          "id": "activity",
+          "label": "Activity Feed",
+          "visible": true,
+          "order": 3
+        },
+        {
+          "id": "team",
+          "label": "Team Performance",
+          "visible": true,
+          "order": 4
+        }
+      ],
+      "dark_mode": false,
+      "accent_color": "#1A3A52",
+      "font_family": "DM Sans"
+    },
+    "custom_field_definitions": [],
+    "accent_color": "#1a1a2e",
+    "in_kind_gifts": [
+      {
+        "id": "ink-001",
+        "date": "2026-02-19",
+        "description": "Office furniture donation",
+        "value": 3500,
+        "status": "valued",
+        "donor": "Local Business Ltd"
+      },
+      {
+        "id": "ink-002",
+        "date": "2026-03-06",
+        "description": "IT equipment",
+        "value": 2200,
+        "status": "valued",
+        "donor": "Tech Corp"
+      }
+    ],
+    "mail_campaigns": [
+      {
+        "id": "camp-001",
+        "name": "Autumn Appeals",
+        "start_date": "2026-02-04",
+        "status": "completed",
+        "recipients": 5000,
+        "responses": 287,
+        "revenue": 12500,
+        "cost": 1200
+      },
+      {
+        "id": "camp-002",
+        "name": "Year-end Giving",
+        "start_date": "2026-03-26",
+        "status": "active",
+        "recipients": 8000,
+        "responses": 143,
+        "revenue": 8900,
+        "cost": 1500
+      }
+    ],
+    "donors": [
+      {
+        "id": "donor-001",
+        "name": "Alice Johnson",
+        "type": "individual",
+        "email": "alice@email.com",
+        "total_given": 5000,
+        "donations": 3,
+        "last_gift": "2026-03-16"
+      },
+      {
+        "id": "donor-002",
+        "name": "Corporate Sponsorships Ltd",
+        "type": "corporate",
+        "contact": "John Smith",
+        "total_given": 25000,
+        "donations": 5,
+        "last_gift": "2026-03-31"
+      },
+      {
+        "id": "donor-003",
+        "name": "Sarah Chen",
+        "type": "individual",
+        "email": "sarah@email.com",
+        "total_given": 3200,
+        "donations": 8,
+        "last_gift": "2026-02-19"
+      }
+    ],
+    "grant_applications": [
+      {
+        "id": "grant-001",
+        "name": "Health & Wellbeing Fund",
+        "funder": "National Lottery Fund",
+        "amount": 150000,
+        "status": "awarded",
+        "submitted": "2025-10-07",
+        "awarded": "2026-02-04"
+      },
+      {
+        "id": "grant-002",
+        "name": "Youth Skills Initiative",
+        "funder": "Big Lottery Fund",
+        "amount": 200000,
+        "status": "under_review",
+        "submitted": "2026-01-05",
+        "decision_date": "2026-05-05"
+      },
+      {
+        "id": "grant-003",
+        "name": "Emergency Support",
+        "funder": "Local Authority",
+        "amount": 50000,
+        "status": "draft",
+        "submitted": null
+      }
+    ],
+    "pledges": [
+      {
+        "id": "pledge-001",
+        "donor": "donor-001",
+        "amount": 2000,
+        "due_date": "2026-06-04",
+        "status": "pending",
+        "purpose": "Summer programme funding"
+      },
+      {
+        "id": "pledge-002",
+        "donor": "donor-002",
+        "amount": 5000,
+        "due_date": "2026-05-05",
+        "status": "fulfilled",
+        "purpose": "General unrestricted",
+        "fulfilled_date": "2026-03-31"
+      }
+    ],
+    "calendar_tokens": [
+      {
+        "token": "8c2e996cbcd1b4f510e25b1563bc7d227a80b20c726e49e3",
+        "userId": "s1",
+        "createdAt": "2026-04-05T19:13:33.957Z",
+        "projectIds": null
+      }
+    ],
+    "notifications": [
+      {
+        "id": "notif_1775420689793_c5dm",
+        "type": "approval_pending",
+        "title": "1 approval(s) waiting",
+        "message": "Community Mental Health Initiative has 1 expenditure item(s) awaiting approval for over 7 days.",
+        "severity": "warning",
+        "userId": null,
+        "projectId": "proj-001",
+        "actionUrl": "#approvals",
+        "meta": null,
+        "read": false,
+        "readBy": [],
+        "createdAt": "2026-04-05T20:24:49.793Z"
+      },
+      {
+        "id": "notif_1775419622949_8cgf",
+        "type": "approval_pending",
+        "title": "1 approval(s) waiting",
+        "message": "Community Mental Health Initiative has 1 expenditure item(s) awaiting approval for over 7 days.",
+        "severity": "warning",
+        "userId": null,
+        "projectId": "proj-001",
+        "actionUrl": "#approvals",
+        "meta": null,
+        "read": false,
+        "readBy": [],
+        "createdAt": "2026-04-05T20:07:02.949Z"
+      },
+      {
+        "id": "notif_1775419101068_grja",
+        "type": "approval_pending",
+        "title": "1 approval(s) waiting",
+        "message": "Community Mental Health Initiative has 1 expenditure item(s) awaiting approval for over 7 days.",
+        "severity": "warning",
+        "userId": null,
+        "projectId": "proj-001",
+        "actionUrl": "#approvals",
+        "meta": null,
+        "read": false,
+        "readBy": [],
+        "createdAt": "2026-04-05T19:58:21.068Z"
+      },
+      {
+        "id": "notif_1775418777683_bkhr",
+        "type": "approval_pending",
+        "title": "1 approval(s) waiting",
+        "message": "Community Mental Health Initiative has 1 expenditure item(s) awaiting approval for over 7 days.",
+        "severity": "warning",
+        "userId": null,
+        "projectId": "proj-001",
+        "actionUrl": "#approvals",
+        "meta": null,
+        "read": false,
+        "readBy": [],
+        "createdAt": "2026-04-05T19:52:57.683Z"
+      },
+      {
+        "id": "notif_1775418448434_3g5j",
+        "type": "approval_pending",
+        "title": "1 approval(s) waiting",
+        "message": "Community Mental Health Initiative has 1 expenditure item(s) awaiting approval for over 7 days.",
+        "severity": "warning",
+        "userId": null,
+        "projectId": "proj-001",
+        "actionUrl": "#approvals",
+        "meta": null,
+        "read": false,
+        "readBy": [],
+        "createdAt": "2026-04-05T19:47:28.434Z"
+      },
+      {
+        "id": "notif_1775418141588_4u2p",
+        "type": "approval_pending",
+        "title": "1 approval(s) waiting",
+        "message": "Community Mental Health Initiative has 1 expenditure item(s) awaiting approval for over 7 days.",
+        "severity": "warning",
+        "userId": null,
+        "projectId": "proj-001",
+        "actionUrl": "#approvals",
+        "meta": null,
+        "read": false,
+        "readBy": [],
+        "createdAt": "2026-04-05T19:42:21.588Z"
+      },
+      {
+        "id": "notif_1775417212328_f971",
+        "type": "approval_pending",
+        "title": "1 approval(s) waiting",
+        "message": "Community Mental Health Initiative has 1 expenditure item(s) awaiting approval for over 7 days.",
+        "severity": "warning",
+        "userId": null,
+        "projectId": "proj-001",
+        "actionUrl": "#approvals",
+        "meta": null,
+        "read": false,
+        "readBy": [],
+        "createdAt": "2026-04-05T19:26:52.328Z"
+      },
+      {
+        "id": "notif_1775416860617_uinm",
+        "type": "approval_pending",
+        "title": "1 approval(s) waiting",
+        "message": "Community Mental Health Initiative has 1 expenditure item(s) awaiting approval for over 7 days.",
+        "severity": "warning",
+        "userId": null,
+        "projectId": "proj-001",
+        "actionUrl": "#approvals",
+        "meta": null,
+        "read": false,
+        "readBy": [],
+        "createdAt": "2026-04-05T19:21:00.617Z"
+      },
+      {
+        "id": "notif_1775416859677_6ttn",
+        "type": "approval_pending",
+        "title": "1 approval(s) waiting",
+        "message": "Community Mental Health Initiative has 1 expenditure item(s) awaiting approval for over 7 days.",
+        "severity": "warning",
+        "userId": null,
+        "projectId": "proj-001",
+        "actionUrl": "#approvals",
+        "meta": null,
+        "read": false,
+        "readBy": [],
+        "createdAt": "2026-04-05T19:20:59.677Z"
+      }
+    ],
+    "audit_log": [
+      {
+        "id": "audit_1775420689793_ywy0h",
+        "userId": null,
+        "userName": null,
+        "targetId": null,
+        "targetType": null,
+        "ip": null,
+        "meta": {
+          "event": "startup",
+          "version": "2.0.0"
+        },
+        "timestamp": "2026-04-05T20:24:49.793Z"
+      },
+      {
+        "id": "audit_1775419622950_0sv9b",
+        "userId": null,
+        "userName": null,
+        "targetId": null,
+        "targetType": null,
+        "ip": null,
+        "meta": {
+          "event": "startup",
+          "version": "2.0.0"
+        },
+        "timestamp": "2026-04-05T20:07:02.950Z"
+      },
+      {
+        "id": "audit_1775419101069_35ury",
+        "userId": null,
+        "userName": null,
+        "targetId": null,
+        "targetType": null,
+        "ip": null,
+        "meta": {
+          "event": "startup",
+          "version": "2.0.0"
+        },
+        "timestamp": "2026-04-05T19:58:21.069Z"
+      },
+      {
+        "id": "audit_1775418777684_9nek5",
+        "userId": null,
+        "userName": null,
+        "targetId": null,
+        "targetType": null,
+        "ip": null,
+        "meta": {
+          "event": "startup",
+          "version": "2.0.0"
+        },
+        "timestamp": "2026-04-05T19:52:57.684Z"
+      },
+      {
+        "id": "audit_1775418448435_pa1oy",
+        "userId": null,
+        "userName": null,
+        "targetId": null,
+        "targetType": null,
+        "ip": null,
+        "meta": {
+          "event": "startup",
+          "version": "2.0.0"
+        },
+        "timestamp": "2026-04-05T19:47:28.435Z"
+      },
+      {
+        "id": "audit_1775418141589_awgg0",
+        "userId": null,
+        "userName": null,
+        "targetId": null,
+        "targetType": null,
+        "ip": null,
+        "meta": {
+          "event": "startup",
+          "version": "2.0.0"
+        },
+        "timestamp": "2026-04-05T19:42:21.589Z"
+      },
+      {
+        "id": "audit_1775417212329_libig",
+        "userId": null,
+        "userName": null,
+        "targetId": null,
+        "targetType": null,
+        "ip": null,
+        "meta": {
+          "event": "startup",
+          "version": "2.0.0"
+        },
+        "timestamp": "2026-04-05T19:26:52.329Z"
+      },
+      {
+        "id": "audit_1775416925091_3qbrp",
+        "action": "REPORT_GENERATED",
+        "userId": "s1",
+        "userName": "Aoife Brennan",
+        "targetId": "proj-001",
+        "targetType": "project",
+        "ip": null,
+        "meta": {
+          "format": "text"
+        },
+        "timestamp": "2026-04-05T19:22:05.091Z"
+      },
+      {
+        "id": "audit_1775416860640_h81o7",
+        "action": "DATABASE_EXPORTED",
+        "userId": "s1",
+        "userName": "Aoife Brennan",
+        "targetId": null,
+        "targetType": null,
+        "ip": null,
+        "meta": {
+          "format": "csv",
+          "type": "financial_summary"
+        },
+        "timestamp": "2026-04-05T19:21:00.640Z"
+      },
+      {
+        "id": "audit_1775416859678_z752k",
+        "userId": null,
+        "userName": null,
+        "targetId": null,
+        "targetType": null,
+        "ip": null,
+        "meta": {
+          "event": "startup",
+          "version": "2.0.0"
+        },
+        "timestamp": "2026-04-05T19:20:59.678Z"
+      }
+    ]
+  },
+  "staff": [
+    {
+      "id": "s1",
+      "name": "Aoife Brennan",
+      "initials": "AB",
+      "role": "ceo",
+      "email": "finance@cybersafekids.ie",
+      "color": "#2D1B69",
+      "last_login": "2026-04-05T09:25:47.686Z",
+      "lastLogin": "2026-04-05T20:29:59.092Z"
+    },
+    {
+      "id": "s2",
+      "name": "Ciarán Murphy",
+      "initials": "CM",
+      "role": "manager",
+      "email": "cmurphy@cybersafekids.ie",
+      "color": "#457B9D",
+      "last_login": "2026-04-05T09:25:40.077Z"
+    },
+    {
+      "id": "s3",
+      "name": "Siobhán Kelly",
+      "initials": "SK",
+      "role": "admin",
+      "email": "skelly@cybersafekids.ie",
+      "color": "#2A9D8F"
+    },
+    {
+      "id": "s4",
+      "name": "Declan O'Brien",
+      "initials": "DO",
+      "role": "worker",
+      "email": "dobrien@cybersafekids.ie",
+      "color": "#E63946"
+    },
+    {
+      "id": "s5",
+      "name": "Niamh Fitzgerald",
+      "initials": "NF",
+      "role": "worker",
+      "email": "nfitzgerald@cybersafekids.ie",
+      "color": "#F4A261"
+    },
+    {
+      "id": "s6",
+      "name": "Roisín Walsh",
+      "initials": "RW",
+      "role": "worker",
+      "email": "rwalsh@cybersafekids.ie",
+      "color": "#6D6875",
+      "last_login": "2026-04-04T21:21:28.732Z"
+    },
+    {
+      "id": "usr_1775416925008",
+      "name": "Test User",
+      "email": "test@example.com",
+      "password": "pbkdf2:100000:de36a5bc5b09402b643dc38c32aa5581411046f7723995224e298c3455a107eb:c54aa4f452f861149277d48bfef696037b87ab7711720fe1ff43bd10364e121914c4c01786d8addd523583ed7d721e7cc49e27fea0210a443c6bcbc577fa354f",
+      "role": "worker",
+      "title": "",
+      "org": "Test Org",
+      "initials": "TU",
+      "color": "#1A3A52",
+      "createdAt": "2026-04-05T19:22:05.033Z",
+      "lastLogin": null
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-001",
+      "name": "Community Mental Health Initiative",
+      "description": "Expanding mental health services across 5 communities",
+      "funder": "National Lottery Fund",
+      "status": "active",
+      "start": "2025-12-06",
+      "end": "2026-08-03",
+      "total": 150000,
+      "team": [
+        "staff-001",
+        "staff-002"
+      ],
+      "expenditure": [
+        {
+          "id": "exp-001",
+          "date": "2026-03-06",
+          "category": "Staff",
+          "amount": 5000,
+          "status": "approved",
+          "logged_by": "staff-001",
+          "description": "October salaries"
+        },
+        {
+          "id": "exp-002",
+          "date": "2026-03-16",
+          "category": "Services",
+          "amount": 3500,
+          "status": "approved",
+          "logged_by": "staff-001",
+          "description": "Counselling services"
+        },
+        {
+          "id": "exp-003",
+          "date": "2026-03-26",
+          "category": "Materials",
+          "amount": 1200,
+          "status": "pending",
+          "logged_by": "staff-002",
+          "description": "Training materials"
+        }
+      ],
+      "outcomes": [
+        {
+          "id": "out-001",
+          "name": "500 individuals counselled",
+          "achieved": 280,
+          "target": 500
+        },
+        {
+          "id": "out-002",
+          "name": "Training delivered to 50 staff",
+          "achieved": 42,
+          "target": 50
+        }
+      ]
+    },
+    {
+      "id": "proj-002",
+      "name": "Youth Employment Programme",
+      "description": "Job training and placement for 16-25 year olds",
+      "funder": "Department of Work & Pensions",
+      "status": "active",
+      "start": "2026-02-04",
+      "end": "2026-10-02",
+      "total": 200000,
+      "team": [
+        "staff-001",
+        "staff-003"
+      ],
+      "expenditure": [
+        {
+          "id": "exp-004",
+          "date": "2026-03-21",
+          "category": "Staff",
+          "amount": 8000,
+          "status": "approved",
+          "logged_by": "staff-003",
+          "description": "Trainer salaries"
+        }
+      ],
+      "outcomes": [
+        {
+          "id": "out-003",
+          "name": "200 young people trained",
+          "achieved": 145,
+          "target": 200
+        },
+        {
+          "id": "out-004",
+          "name": "120 job placements",
+          "achieved": 87,
+          "target": 120
+        }
+      ]
+    }
+  ]
+}

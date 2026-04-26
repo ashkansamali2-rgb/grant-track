@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FundFlow | Organisation Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=DM+Mono:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div id="login-screen">
+        <div class="login-split">
+            <div class="login-left">
+                <div class="login-logo">FundFlow</div>
+                <div class="login-left-body">
+                    <h1 class="login-headline">Built for charities that take compliance seriously.</h1>
+                    <p class="login-desc">Track restricted grants, log expenditure, manage team allocations, and
+                        generate funder reports — all in one place.</p>
+                    <ul class="login-feature-list">
+                        <li>Automatic budget health monitoring</li>
+                        <li>One-click funder reports</li>
+                        <li>Full audit trail for every transaction</li>
+                        <li>Role-based access for your whole team</li>
+                    </ul>
+                </div>
+                <div class="login-org-label" id="login-org-label"></div>
+            </div>
+            <div class="login-right">
+                <div class="login-panel">
+                    <p class="login-welcome-label">Welcome back</p>
+                    <h2 class="login-main-heading">Sign in to FundFlow</h2>
+
+                    <div class="login-field" style="margin-top: 40px;">
+                        <label class="login-label" for="login-email">Email address</label>
+                        <input type="email" id="login-email" class="login-input" placeholder="you@organisation.org"
+                            autocomplete="email">
+                    </div>
+
+                    <div class="login-field" style="position:relative;">
+                        <label class="login-label" for="login-password">Password</label>
+                        <input type="password" id="login-password" class="login-input" placeholder="Enter your password"
+                            autocomplete="current-password">
+                        <a href="#" class="login-forgot" tabindex="-1">Forgot password?</a>
+                    </div>
+
+                    <div id="login-error" class="login-error-msg hidden">Incorrect credentials. Please try again.</div>
+
+                    <button id="login-btn" class="login-btn-primary">Sign in</button>
+
+                    <!-- Sign-up toggle link -->
+                    <div
+                        style="text-align: center; margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--border);">
+                        <p style="font-size: 13px; color: var(--text-muted); margin: 0;">
+                            New to FundFlow? <a href="#" id="show-signup-link" class="login-signup-link">Create
+                                account</a>
+                        </p>
+                    </div>
+
+                    <!-- Sign-up form (hidden by default) -->
+                    <div id="signup-form" class="login-signup-form hidden">
+                        <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 20px;">
+                            <button id="back-to-login-link" class="login-back-link">&larr;</button>
+                            <p style="font-size: 13px; color: var(--text-muted); margin: 0;">Create New Account</p>
+                        </div>
+
+                        <div class="login-field">
+                            <label class="login-label" for="signup-org">Organisation Name</label>
+                            <input type="text" id="signup-org" class="login-input" placeholder="e.g. CyberSafe Kids"
+                                autocomplete="off">
+                        </div>
+
+                        <div class="login-field">
+                            <label class="login-label" for="signup-name">Your Full Name</label>
+                            <input type="text" id="signup-name" class="login-input" placeholder="e.g. Aoife Brennan"
+                                autocomplete="name">
+                        </div>
+
+                        <div class="login-field">
+                            <label class="login-label" for="signup-email">Email Address</label>
+                            <input type="email" id="signup-email" class="login-input" placeholder="you@organisation.org"
+                                autocomplete="email">
+                        </div>
+
+                        <div class="login-field">
+                            <label class="login-label" for="signup-title">Job Title</label>
+                            <input type="text" id="signup-title" class="login-input" placeholder="e.g. Finance Lead"
+                                autocomplete="off">
+                        </div>
+
+                        <div class="login-field">
+                            <label class="login-label" for="signup-role">Role</label>
+                            <select id="signup-role" class="login-input">
+                                <option value="">Select a role</option>
+                                <option value="ceo">CEO / Director</option>
+                                <option value="admin">Admin</option>
+                                <option value="manager">Manager</option>
+                                <option value="worker">Worker</option>
+                            </select>
+                        </div>
+
+                        <div class="login-field">
+                            <label class="login-label" for="signup-password">Password</label>
+                            <input type="password" id="signup-password" class="login-input"
+                                placeholder="Create a password" autocomplete="new-password">
+                        </div>
+
+                        <div class="login-field">
+                            <label class="login-label" for="signup-password-confirm">Confirm Password</label>
+                            <input type="password" id="signup-password-confirm" class="login-input"
+                                placeholder="Confirm password" autocomplete="new-password">
+                        </div>
+
+                        <div id="signup-error" class="login-error-msg hidden"></div>
+
+                        <button id="signup-btn" class="login-btn-primary">Create Account</button>
+                    </div>
+
+                    <div id="dev-accounts" class="dev-accounts-panel"></div>
+
+                    <!-- Hidden elements kept for JS compatibility -->
+                    <div id="login-state-1" class="hidden">
+                        <div id="login-user-cards" class="login-user-grid"></div>
+                    </div>
+                    <div id="login-state-2" class="hidden">
+                        <div id="login-avatar-large" class="login-avatar-lg"></div>
+                        <div class="login-greeting">
+                            <div class="greet-line">Welcome back</div>
+                            <div id="login-greet-name" class="greet-name"></div>
+                            <div id="login-last-login" class="greet-last"></div>
+                        </div>
+                    </div>
+                    <div class="login-back hidden" onclick="backToUserSelect()">Not you? Go back</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="setup-wizard" class="hidden">
+        <!-- Setup Steps -->
+    </div>
+
+    <div id="sidebar" class="hidden">
+        <div class="sidebar-toggle" onclick="toggleSidebar()">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+        </div>
+        <div class="brand">FundFlow</div>
+        <nav id="main-nav">
+            <!-- Sections and buttons injected by JS -->
+        </nav>
+        <div id="sidebar-projects-sect">
+            <div class="sidebar-section-label clickable" onclick="toggleSidebarSection('projects')">
+                <span id="sb-proj-arrow">▼</span> Projects
+            </div>
+            <div id="sidebar-project-list" class="sidebar-project-list"></div>
+        </div>
+        <div id="current-user-strip"></div>
+        <button id="logout-btn" class="logout-btn" onclick="window.handleLogout()">Sign Out</button>
+    </div>
+
+    <div id="main-content" class="hidden">
+        <!-- Renderers inject html here -->
+    </div>
+
+    <div id="modal-overlay" class="hidden">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h2 id="modal-title" class="modal-title">...</h2>
+                <button id="modal-close" class="modal-close" onclick="window.closeModal()">&times;</button>
+            </div>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <div id="cmd-palette" class="cmd-palette hidden">
+        <input type="text" class="cmd-input" placeholder="Type to search views, projects, and staff...">
+        <div id="cmd-results" class="cmd-results"></div>
+    </div>
+
+    <div id="toast-stack"></div>
+
+    <!-- Chart.js for professional trend visualization -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.js"></script>
+
+    <!-- Chat Panel for team messaging -->
+    <div id="chat-panel" class="chat-panel hidden">
+        <div class="chat-header">
+            <h3 id="chat-title">Team Chat</h3>
+            <button onclick="closeChatPanel()" class="btn-close">×</button>
+        </div>
+        <div id="chat-messages" class="chat-messages"></div>
+        <div class="chat-input-area">
+            <input type="text" id="chat-input" class="chat-input" placeholder="Type a message...">
+            <button class="btn btn-sm btn-primary" onclick="sendChatMessage()">Send</button>
+        </div>
+    </div>
+
+    <!-- Slide-over detail panel (progressive disclosure) -->
+    <div id="slideover-panel" class="slideover-panel" aria-modal="true" role="dialog" aria-label="Detail Panel">
+        <div class="slideover-backdrop" onclick="closeSlideover()"></div>
+        <div class="slideover-drawer">
+            <div class="slideover-header">
+                <h2 id="slideover-title" class="slideover-title"></h2>
+                <button class="slideover-close" onclick="closeSlideover()" aria-label="Close">&times;</button>
+            </div>
+            <div id="slideover-body" class="slideover-body"></div>
+        </div>
+    </div>
+
+    <!-- Connection status banner -->
+    <div id="connection-banner" class="connection-banner hidden" role="status" aria-live="polite"></div>
+
+    <!-- Error boundaries & API client load first -->
+    <script src="js/error-boundaries.js?v=20260405a"></script>
+    <script src="js/api-client.js?v=20260405a"></script>
+    <script src="js/app.js?v=20260405b"></script>
+    <script src="js/features.js?v=20260405c"></script>
+    <script src="js/notifications-client.js?v=20260405a"></script>
+
+    <script>
+    // Slide-over helpers
+    (function () {
+        'use strict';
+
+        document.addEventListener('DOMContentLoaded', function () {
+
+            window.openSlideover = function (title, bodyHtml) {
+                const panel = document.getElementById('slideover-panel');
+                const titleEl = document.getElementById('slideover-title');
+                const bodyEl = document.getElementById('slideover-body');
+                if (!panel || !titleEl || !bodyEl) return;
+                titleEl.textContent = title;
+                bodyEl.innerHTML = bodyHtml;
+                panel.classList.add('open');
+                document.body.style.overflow = 'hidden';
+            };
+
+            window.closeSlideover = function () {
+                const panel = document.getElementById('slideover-panel');
+                if (panel) panel.classList.remove('open');
+                document.body.style.overflow = '';
+            };
+
+            // Close slide-over on Escape
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') window.closeSlideover();
+            });
+
+            // Patch login button to hit server-side auth
+        });
+    })();
+    </script>
+</body>
+
+</html>
